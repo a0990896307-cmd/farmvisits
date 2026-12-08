@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#16a34a"/>
+  
+  <!-- Wheat stalk -->
+  <g transform="translate(32, 32)">
+    <!-- Main stem -->
+    <line x1="0" y1="18" x2="0" y2="-10" stroke="#fbbf24" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Wheat grains - left -->
+    <ellipse cx="-5" cy="-6" rx="3" ry="5" fill="#fbbf24" transform="rotate(-20, -5, -6)"/>
+    <ellipse cx="-6" cy="2" rx="3" ry="5" fill="#fbbf24" transform="rotate(-25, -6, 2)"/>
+    <ellipse cx="-5" cy="10" rx="3" ry="5" fill="#fbbf24" transform="rotate(-20, -5, 10)"/>
+    
+    <!-- Wheat grains - right -->
+    <ellipse cx="5" cy="-6" rx="3" ry="5" fill="#fbbf24" transform="rotate(20, 5, -6)"/>
+    <ellipse cx="6" cy="2" rx="3" ry="5" fill="#fbbf24" transform="rotate(25, 6, 2)"/>
+    <ellipse cx="5" cy="10" rx="3" ry="5" fill="#fbbf24" transform="rotate(20, 5, 10)"/>
+    
+    <!-- Top grain -->
+    <ellipse cx="0" cy="-14" rx="2.5" ry="4" fill="#fbbf24"/>
+    
+    <!-- Map pin -->
+    <g transform="translate(12, -16)">
+      <path d="M0,-6 C-3.5,-6 -6,-3.5 -6,0 C-6,4 0,8 0,8 C0,8 6,4 6,0 C6,-3.5 3.5,-6 0,-6Z" fill="#ef4444"/>
+      <circle cx="0" cy="-0.5" r="2" fill="white"/>
+    </g>
+  </g>
+  
+  <!-- Austrian flag stripe hint at bottom -->
+  <rect x="12" y="52" width="40" height="3" rx="1.5" fill="#ef4444" opacity="0.8"/>
+</svg>
